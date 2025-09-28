@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+      <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@33.003/misc/Farsi-Digits/Vazirmatn-FD-font-face.css" rel="stylesheet">
+    <title>دانش اموزان</title>
+</head>
+<style>
+    table {
+        direction: rtl;
+        border-collapse: collapse;
+        width: 50%;
+    }
+
+    th,
+    td {
+        border: 1px solid black;
+        padding: 10px;
+        text-align: center;
+    }
+
+    th {
+        background-color: #f2f2f2;
+    }
+</style>
+
+<body>
+    <table>
+        <tr>
+            <th>نام</th>
+            <th>نام خانوادگی</th>
+            <th>شماره ملی</th>
+
+        </tr>
+       
+  
+  <table id="studenttable"></table>
+       
+
+    </table>
+    
+    <script>
+        const students = [
+            {
+                firstname: "مبینا",
+                lastname: "معصومی",
+                ssn: 12345
+
+            },
+            {
+                firstname: "پرنیا",
+                lastname: "فلاحی",
+                ssn: 4321
+
+            },
+            {
+                firstname: "رها",
+                lastname: "خالقی",
+                ssn: 65432
+
+            }
+        ]
+        const table = document.querySelector("tbody");
+        const tableBody = document.getElementById("studenttable");
+        for (let index = 0; index < students.length; index++) {
+            debugger
+            const tr = document.createElement("tr");
+
+            const tdfname = document.createElement("td");
+            tdfname.textContent = students[index].firstname;
+            tr.appendChild(tdfname);
+
+            const tdlastname = document.createElement("td")
+            tdlastname.textContent = students[index].lastname;
+            tr.appendChild(tdlastname);
+
+            const tdssn = document.createElement("td");
+            tdssn.textContent = students[index].ssn;
+            tr.appendChild(tdssn);
+            
+
+            table.appendChild(tr);
+
+
+
+
+
+
+
+
+
+        }
+    </script>
+</body>
+
+</html>
